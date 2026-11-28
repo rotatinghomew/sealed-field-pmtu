@@ -1,0 +1,383 @@
+{
+  "routes": [
+    {
+      "path": "ridge",
+      "epoch": 1,
+      "direction": "up",
+      "peer": "collector",
+      "kinds": [
+        "audio",
+        "photo"
+      ],
+      "from": 0,
+      "until": 19,
+      "initialPmtu": 1240,
+      "overhead": 88
+    },
+    {
+      "path": "relay",
+      "epoch": 3,
+      "direction": "up",
+      "peer": "collector",
+      "kinds": [
+        "audio"
+      ],
+      "from": 7,
+      "until": 43,
+      "initialPmtu": 910,
+      "overhead": 112
+    },
+    {
+      "path": "relay",
+      "epoch": 4,
+      "direction": "up",
+      "peer": "collector",
+      "kinds": [
+        "audio"
+      ],
+      "from": 23,
+      "until": 50,
+      "initialPmtu": 1000,
+      "overhead": 144
+    },
+    {
+      "path": "ridge",
+      "epoch": 2,
+      "direction": "up",
+      "peer": "collector",
+      "kinds": [
+        "audio",
+        "photo"
+      ],
+      "from": 32,
+      "until": 55,
+      "initialPmtu": 1160,
+      "overhead": 88
+    }
+  ],
+  "objects": [
+    {
+      "object": "vox-1",
+      "file": "vox-1.bin",
+      "bytes": 1700,
+      "digest": "677c7b5ccded0125de34d60bec909551367dc04c8589fb37d6584f20225756ef"
+    },
+    {
+      "object": "image-1",
+      "file": "image-1.bin",
+      "bytes": 980,
+      "digest": "2ec579fe010b1a414ca1a457b5a221af751bb9731772033ef042880f0840b520"
+    }
+  ],
+  "sent": [
+    {
+      "at": 1,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p7",
+      "object": "vox-1",
+      "start": 0,
+      "until": 900,
+      "wireBytes": 988
+    },
+    {
+      "at": 2,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p8",
+      "object": "vox-1",
+      "start": 900,
+      "until": 1700,
+      "wireBytes": 888
+    },
+    {
+      "at": 3,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p9",
+      "object": "image-1",
+      "start": 0,
+      "until": 640,
+      "wireBytes": 728
+    },
+    {
+      "at": 6,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "z1",
+      "object": null,
+      "start": null,
+      "until": null,
+      "wireBytes": 1160
+    },
+    {
+      "at": 8,
+      "path": "relay",
+      "epoch": 3,
+      "packet": "p7",
+      "object": "vox-1",
+      "start": 500,
+      "until": 1260,
+      "wireBytes": 872
+    },
+    {
+      "at": 13,
+      "path": "relay",
+      "epoch": 3,
+      "packet": "p8",
+      "object": "vox-1",
+      "start": 1260,
+      "until": 1700,
+      "wireBytes": 552
+    },
+    {
+      "at": 22,
+      "path": "relay",
+      "epoch": 3,
+      "packet": "z3",
+      "object": null,
+      "start": null,
+      "until": null,
+      "wireBytes": 890
+    },
+    {
+      "at": 26,
+      "path": "relay",
+      "epoch": 4,
+      "packet": "z3",
+      "object": null,
+      "start": null,
+      "until": null,
+      "wireBytes": 980
+    },
+    {
+      "at": 34,
+      "path": "ridge",
+      "epoch": 2,
+      "packet": "p1",
+      "object": "image-1",
+      "start": 520,
+      "until": 980,
+      "wireBytes": 548
+    }
+  ],
+  "hints": [
+    {
+      "at": 4,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p8",
+      "observedPmtu": 820
+    },
+    {
+      "at": 9,
+      "path": "relay",
+      "epoch": 3,
+      "packet": "unknown",
+      "observedPmtu": 700
+    },
+    {
+      "at": 22,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p7",
+      "observedPmtu": 750
+    },
+    {
+      "at": 30,
+      "path": "relay",
+      "epoch": 3,
+      "packet": "z3",
+      "observedPmtu": 770
+    }
+  ],
+  "fragmentObservations": [
+    {
+      "at": 5,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p9",
+      "object": "image-1",
+      "start": 0,
+      "until": 520,
+      "authenticated": true,
+      "data": "X3CBkqO0xdbn+A4fMEFSY3SQobLD1OX2DB0uP1BhcoOUpcHS4/QKGyw9Tl9wgZKjtMXW8ggZKjtMXW5/kKGyw9Tl9gwoOUpbbH2On7DB0uP0ChssPVlqe4ydrr/Q4fIIGSo7TF1uipusvc7f8AYXKDlKW2x9jp+7zN3uBBUmN0hZanuMna6/0OwCEyQ1RldoeYqbrL3O3/AGIjNEVWZ3iJmqu8zd7gQVJjdTZHWGl6i5ytvsAhMkNUZXaISVprfI2eoAESIzRFVmd4iZtcbX6PkPIDFCU2R1hpeoucrm9w0eL0BRYnOElaa3yNnqABwtPk9gcYKTpLXG1+j5DyAxTV5vgJGis8TV5vcNHi9AUWJ+j6CxwtPk9QscLT5PYHGCk6/A0eLzCRorPE1eb4CRorPE4PEHGCk6S1xtfo+gscLT5PUWJzhJWmt8jZ6vwNHi8wkaK0dYaXqLnK2+z+DxBxgpOktceImaq7zN3u8FFic4SVprfI2pusvc7QMUJTZHWGl6i5ytvtrrARIjNEVWZ3iJmqu8zd7vECEyQ1RldoeYqbrL3O0DFCVBUmN0hZanuMna6wESIzRFVnKDlKW2x9jp+hAhMkNUZXaHo7TF1uf4Dh8wQVJjdIWWp7jU5fYMHS4/UGFyg5SltsfY6QobLD1OX3CBkqO0xdbn+A4fO0xdbn+QobLD1A=="
+    },
+    {
+      "at": 7,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p7",
+      "object": "vox-1",
+      "start": 0,
+      "until": 500,
+      "authenticated": true,
+      "data": "AxQlNkdYaXqLnK2+z+DxBxg0RVZneImaq7zN3u8FFic4SWV2h5ipusvc7QMUJTZHWGl6lqe4ydrrARIjNEVWZ3iJmqvH2On6ECEyQ1RldoeYqbrL3PgOHzBBUmN0hZanuMna6wESLj9QYXKDlKW2x9jp+hAhMkNfcIGSo7TF1uf4Dh8wQVJjdJChssPU5fYMHS4/UGFyg5SlwdLj9AobLD1OX3CBkqO0xdbyCBkqO0xdbn+QobLD1OX2DCg5SltsfY6fsMHS4/QKGyw9WWp7jJ2uv9Dh8ggZKjtMXW6Km6y9zt/wBhcoOUpbbH2On7vM3e4EFSY3SFlqe4ydrr/Q7AITJDVGV2h5ipusvc7f8AYiM0RVZneImaq7zN3uBBUmN1NkdYaXqLnK2+wCEyQ1RldohJWmt8jZ6gARIjNEVWZ3iJm1xtfo+Q8gMUJTZHWGl6i5yub3DR4vQFFic4SVprfI2eoAHC0+T2BxgpOktcbX6PkPIDFNXm+AkaKzxNXm9w0eL0BRYn6PoLHC0+T1CxwtPk9gcYKTr8DR4vMJGis8TV5vgJGis8Tg8QcYKTpLXG1+j6CxwtPk9RYnOElaa3yNnq/A0eLzCRorR1hpeoucrb7P4PEHGCk6S1x4iZqrvM3e7wUWJzhJWmt8jam6y9ztAxQ="
+    },
+    {
+      "at": 10,
+      "path": "relay",
+      "epoch": 3,
+      "packet": "p7",
+      "object": "vox-1",
+      "start": 500,
+      "until": 1260,
+      "authenticated": true,
+      "data": "JTZHWGl6i5ytvtrrARIjNEVWZ3iJmqu8zd7vECEyQ1RldoeYqbrL3O0DFCVBUmN0hZanuMna6wESIzRFVnKDlKW2x9jp+hAhMkNUZXaHo7TF1uf4Dh8wQVJjdIWWp7jU5fYMHS4/UGFyg5SltsfY6QobLD1OX3CBkqO0xdbn+A4fO0xdbn+QobLD1OX2DB0uP1BsfY6fsMHS4/QKGyw9Tl9wgZ2uv9Dh8ggZKjtMXW5/kKGyzt/wBhcoOUpbbH2On7DB0uMEFSY3SFlqe4ydrr/Q4fIIGTVGV2h5ipusvc7f8AYXKDlKZneImaq7zN3uBBUmN0hZanuXqLnK2+wCEyQ1RldoeYqbrMjZ6gARIjNEVWZ3iJmqu8zd+Q8gMUJTZHWGl6i5ytvsAhMvQFFic4SVprfI2eoAESIzRGBxgpOktcbX6PkPIDFCU2R1kaKzxNXm9w0eL0BRYnOElabC0+T1CxwtPk9gcYKTpLXG1/MJGis8TV5vgJGis8TV5vcNKTpLXG1+j6CxwtPk9QscLT5aa3yNnq/A0eLzCRorPE1eb4ucrb7P4PEHGCk6S1xtfo+gvM3e7wUWJzhJWmt8jZ6vwNHtAxQlNkdYaXqLnK2+z+DxByM0RVZneImaq7zN3u8FFic4VGV2h5ipusvc7QMUJTZHWGmFlqe4ydrrARIjNEVWZ3iJmrbH2On6ECEyQ1RldoeYqbrL5/gOHzBBUmN0hZanuMna6wEdLj9QYXKDlKW2x9jp+hAhMk5fcIGSo7TF1uf4Dh8wQVJjf5ChssPU5fYMHS4/UGFyg5SwwdLj9AobLD1OX3CBkqO0xeHyCBkqO0xdbn+QobLD1OX2Fyg5SltsfY6fsMHS4/QKGyxIWWp7jJ2uv9Dh8ggZKjtMXXmKm6y9zt/wBhcoOUpbbH2OqrvM3e4EFSY3SFlqe4ydrr/b7AITJDVGV2h5ipusvc7f8BEiM0RVZneImaq7zN3uBBUmQlNkdYaXqLnK2+wCEyQ1RldzhA=="
+    },
+    {
+      "at": 13,
+      "path": "relay",
+      "epoch": 3,
+      "packet": "p8",
+      "object": "vox-1",
+      "start": 1260,
+      "until": 1700,
+      "authenticated": true,
+      "data": "laa3yNnqABEiM0RVZneIpLXG1+j5DyAxQlNkdYaXqLnV5vcNHi9AUWJzhJWmt8jZ6gscLT5PYHGCk6S1xtfo+Q8gPE1eb4CRorPE1eb3DR4vQFFtfo+gscLT5PULHC0+T2Bxgp6vwNHi8wkaKzxNXm+AkaKzz+DxBxgpOktcbX6PoLHC0+QFFic4SVprfI2er8DR4vMJGjZHWGl6i5ytvs/g8QcYKTpLZ3iJmqu8zd7vBRYnOElaa3yYqbrL3O0DFCU2R1hpeoucrcna6wESIzRFVmd4iZqrvM3e+hAhMkNUZXaHmKm6y9ztAxQwQVJjdIWWp7jJ2usBEiM0RWFyg5SltsfY6foQITJDVGV2kqO0xdbn+A4fMEFSY3SFlqfD1OX2DB0uP1BhcoOUpbbH2PQKGyw9Tl9wgZKjtMXW5/gOKjtMXW5/kKGyw9Tl9gwdLj9bbH2On7DB0uP0ChssPU5fcIydrr/Q4fIIGSo7TF1uf5Chvc7f8AYXKDlKW2x9jp+wwdLuBBUmN0hZanuMna6/0OHyCCQ1RldoeYqbrL3O3/AGFyg5VWZ3iJmqu8zd7gQVJjdIWWo="
+    },
+    {
+      "at": 14,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p7",
+      "object": "vox-1",
+      "start": 0,
+      "until": 900,
+      "authenticated": true,
+      "data": "AxQlNkdYaXqLnK2+z+DxBxg0RVZneImaq7zN3u8FFic4SWV2h5ipusvc7QMUJTZHWGl6lqe4ydrrARIjNEVWZ3iJmqvH2On6ECEyQ1RldoeYqbrL3PgOHzBBUmN0hZanuMna6wESLj9QYXKDlKW2x9jp+hAhMkNfcIGSo7TF1uf4Dh8wQVJjdJChssPU5fYMHS4/UGFyg5SlwdLj9AobLD1OX3CBkqO0xdbyCBkqO0xdbn+QobLD1OX2DCg5SltsfY6fsMHS4/QKGyw9WWp7jJ2uv9Dh8ggZKjtMXW6Km6y9zt/wBhcoOUpbbH2On7vM3e4EFSY3SFlqe4ydrr/Q7AITJDVGV2h5ipusvc7f8AYiM0RVZneImaq7zN3uBBUmN1NkdYaXqLnK2+wCEyQ1RldohJWmt8jZ6gARIjNEVWZ3iJm1xtfo+Q8gMUJTZHWGl6i5yub3DR4vQFFic4SVprfI2eoAHC0+T2BxgpOktcbX6PkPIDFNXm+AkaKzxNXm9w0eL0BRYn6PoLHC0+T1CxwtPk9gcYKTr8DR4vMJGis8TV5vgJGis8Tg8QcYKTpLXG1+j6CxwtPk9RYnOElaa3yNnq/A0eLzCRorR1hpeoucrb7P4PEHGCk6S1x4iZqrvM3e7wUWJzhJWmt8jam6y9ztAxQlNkdYaXqLnK2+2usBEiM0RVZneImaq7zN3u8QITJDVGV2h5ipusvc7QMUJUFSY3SFlqe4ydrrARIjNEVWcoOUpbbH2On6ECEyQ1RldoejtMXW5/gOHzBBUmN0hZanuNTl9gwdLj9QYXKDlKW2x9jpChssPU5fcIGSo7TF1uf4Dh87TF1uf5ChssPU5fYMHS4/UGx9jp+wwdLj9AobLD1OX3CBna6/0OHyCBkqO0xdbn+QobLO3/AGFyg5SltsfY6fsMHS4wQVJjdIWWp7jJ2uv9Dh8ggZNUZXaHmKm6y9zt/wBhcoOUpmd4iZqrvM3e4EFSY3SFlqe5eoucrb7AITJDVGV2h5ipusyNnqABEiM0RVZneImaq7zN35DyAxQlNkdYaXqLnK2+wCEy9AUWJzhJWmt8jZ6gARIjNEYHGCk6S1xtfo+Q8gMUJTZHWRorPE1eb3DR4vQFFic4SVpsLT5PULHC0+T2BxgpOktcbX8wkaKzxNXm+AkaKzxNXm9w0pOktcbX6PoLHC0+T1Cxwt"
+    },
+    {
+      "at": 15,
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p7",
+      "object": "vox-1",
+      "start": 700,
+      "until": 900,
+      "authenticated": true,
+      "data": "NkhZanuMna6/0OHyCBk1RldoeYqbrL3O3/AGFyg5SmZ3iJmqu8zd7gQVJjdIWWp7l6i5ytvsAhMkNUZXaHmKm6zI2eoAESIzRFVmd4iZqrvM3fkPIDFCU2R1hpeoucrb7AITL0BRYnOElaa3yNnqABEiM0RgcYKTpLXG1+j5DyAxQlNkdZGis8TV5vcNHi9AUWJzhJWmwtPk9QscLT5PYHGCk6S1xtfzCRorPE1eb4CRorPE1eb3DSk6S1xtfo+gscLT5PULHC0="
+    },
+    {
+      "at": 36,
+      "path": "ridge",
+      "epoch": 2,
+      "packet": "p1",
+      "object": "image-1",
+      "start": 520,
+      "until": 980,
+      "authenticated": true,
+      "data": "5fYMHS4/UGx9jp+wwdLj9AobLD1OX3CBna6/0OHyCBkqO0xdbn+QobLO3/AGFyg5SltsfY6fsMHS4wQVJjdIWWp7jJ2uv9Dh8ggZNUZXaHmKm6y9zt/wBhcoOUpmd4iZqrvM3e4EFSY3SFlqe5eoucrb7AITJDVGV2h5ipusyNnqABEiM0RVZneImaq7zN35DyAxQlNkdYaXqLnK2+wCEy9AUWJzhJWmt8jZ6gARIjNEYHGCk6S1xtfo+Q8gMUJTZHWRorPE1eb3DR4vQFFic4SVpsLT5PULHC0+T2BxgpOktcbX8wkaKzxNXm+AkaKzxNXm9w0pOktcbX6PoLHC0+T1CxwtPlprfI2er8DR4vMJGis8TV5vi5ytvs/g8QcYKTpLXG1+j6C8zd7vBRYnOElaa3yNnq/A0e0DFCU2R1hpeoucrb7P4PEHIzRFVmd4iZqrvM3e7wUWJzhUZXaHmKm6y9ztAxQlNkdYaYWWp7jJ2usBEiM0RVZneImatsfY6foQITJDVGV2h5ipusvn+A4fMEFSY3SFlqe4ydrrAR0uP1BhcoOUpbbH2On6ECEyTl9wgZKjtMXW5/gOHzBBUmN/kKGyw9Tl9gwdLg=="
+    }
+  ],
+  "receipts": [
+    {
+      "at": 5,
+      "reporter": "collector",
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p9",
+      "kind": "range-ack",
+      "object": "image-1",
+      "start": 0,
+      "until": 520
+    },
+    {
+      "at": 7,
+      "reporter": "collector",
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p7",
+      "kind": "range-ack",
+      "object": "vox-1",
+      "start": 0,
+      "until": 500
+    },
+    {
+      "at": 10,
+      "reporter": "collector",
+      "path": "relay",
+      "epoch": 3,
+      "packet": "p7",
+      "kind": "range-ack",
+      "object": "vox-1",
+      "start": 500,
+      "until": 1260
+    },
+    {
+      "at": 14,
+      "reporter": "collector",
+      "path": "ridge",
+      "epoch": 1,
+      "packet": "p7",
+      "kind": "range-ack",
+      "object": "vox-1",
+      "start": 0,
+      "until": 900
+    },
+    {
+      "at": 16,
+      "reporter": "collector",
+      "path": "relay",
+      "epoch": 3,
+      "packet": "p8",
+      "kind": "range-ack",
+      "object": "vox-1",
+      "start": 1260,
+      "until": 1700
+    },
+    {
+      "at": 18,
+      "reporter": "collector",
+      "path": "relay",
+      "epoch": 3,
+      "packet": "p8",
+      "kind": "complete",
+      "object": "vox-1",
+      "start": 0,
+      "until": 1700
+    },
+    {
+      "at": 27,
+      "reporter": "collector",
+      "path": "relay",
+      "epoch": 4,
+      "packet": "z3",
+      "kind": "probe-ack",
+      "object": null,
+      "start": null,
+      "until": null
+    },
+    {
+      "at": 36,
+      "reporter": "collector",
+      "path": "ridge",
+      "epoch": 2,
+      "packet": "p1",
+      "kind": "range-ack",
+      "object": "image-1",
+      "start": 520,
+      "until": 980
+    }
+  ],
+  "transitions": [
+    {
+      "at": 8,
+      "object": "vox-1",
+      "fromPath": "ridge",
+      "toPath": "relay"
+    },
+    {
+      "at": 10,
+      "object": "image-1",
+      "fromPath": "ridge",
+      "toPath": "relay"
+    },
+    {
+      "at": 33,
+      "object": "image-1",
+      "fromPath": "relay",
+      "toPath": "ridge"
+    }
+  ]
+}
